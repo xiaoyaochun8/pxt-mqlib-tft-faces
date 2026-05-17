@@ -1,1 +1,74 @@
-
+namespace mqlib {
+    export function tftFaceInit() {
+        RBTFT18.drawCircle(
+            64,
+            80,
+            60,
+            Color.Yellow
+        )
+        RBTFT18.drawCircle(
+            64,
+            90,
+            30,
+            Color.Orange
+        )
+        RBTFT18.drawCircle(
+            64,
+            70,
+            40,
+            Color.Yellow
+        )
+        RBTFT18.drawCircle(
+            44,
+            70,
+            15,
+            Color.White
+        )
+        RBTFT18.drawCircle(
+            44,
+            75,
+            10,
+            Color.Black
+        )
+        RBTFT18.drawCircle(
+            84,
+            70,
+            15,
+            Color.White
+        )
+        RBTFT18.drawCircle(
+            84,
+            75,
+            10,
+            Color.Black
+        )
+    }
+    export function tftFaceLookUp() {
+        RBTFT18.drawCircle(
+            44,
+            75,
+            10,
+            Color.White
+        )
+        RBTFT18.drawCircle(
+            44,
+            65,
+            10,
+            Color.Black
+        )
+    }
+    export function tftFaceLookDown() {
+        RBTFT18.drawCircle(
+            44,
+            65,
+            10,
+            Color.White
+        )
+        RBTFT18.drawCircle(
+            44,
+            75,
+            10,
+            Color.Black
+        )
+    }
+}
